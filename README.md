@@ -75,15 +75,15 @@ Press `Ctrl+C` in the terminal to stop the server.
 
 ## Project Roadmap
 
-- [x] Create the static website using HTML, CSS and JavaScript.
-- [x] Start a local HTTP server and verify website files return HTTP 200.
-- [ ] Push the source code to GitHub.
-- [ ] Provision an AWS EC2 Ubuntu instance and configure security groups.
-- [ ] Connect to the EC2 instance using SSH.
-- [ ] Install Docker and deploy the website using Nginx.
-- [ ] Install Java and Jenkins.
-- [ ] Create a three-stage Jenkins CI/CD pipeline.
-- [ ] Configure automated deployment and verify the website.
+-  Create the static website using HTML, CSS and JavaScript.
+-  Start a local HTTP server and verify website files return HTTP 200.
+-  Push the source code to GitHub.
+-  Provision an AWS EC2 Ubuntu instance and configure security groups.
+-  Connect to the EC2 instance using SSH.
+-  Install Docker and deploy the website using Nginx.
+-  Install Java and Jenkins.
+-  Create a three-stage Jenkins CI/CD pipeline.
+-  Configure automated deployment and verify the website.
 
 ## Learning Objectives
 
@@ -95,4 +95,4 @@ Press `Ctrl+C` in the terminal to stop the server.
 
 ## Author
 
-Avaneesh
+Avaneesh Patel
